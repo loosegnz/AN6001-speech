@@ -2,9 +2,6 @@ import gradio as gr
 import os
 from groq import Groq
 
-from google.colab import userdata
-
-
 # Groq API
 client = Groq(api_key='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')
 
