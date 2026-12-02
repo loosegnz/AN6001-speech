@@ -3,7 +3,7 @@ import os
 from groq import Groq
 
 # Groq API
-client = Groq(api_key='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')
+client = Groq(api_key=os.environ.get("GROQ_API_KEY"))
 
 # Groq LLM
 def ask_groq(question):
